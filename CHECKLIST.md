@@ -1,0 +1,21 @@
+# Checklist avant remise
+
+- [x] Projet React/Vite modifiable
+- [x] Deux graphiques de types différents
+- [x] Une interaction fonctionnelle par graphique
+- [x] Sélecteur français/anglais
+- [x] Éléments du premier graphique entièrement localisés
+- [x] Titres, contrôles et descriptions bilingues
+- [x] 3C appliqués : contexte, clutter-free, contraste
+- [x] Thème visuel cohérent et responsive
+- [x] Navigation clavier, focus visible et labels
+- [x] Données synthétiques clairement indiquées
+- [x] Rapport DOCX et PDF
+- [x] Reconnaissance de l’IA
+- [ ] Tester `npm install` puis `npm run dev` sur l’ordinateur d’Omar
+- [ ] Déployer le site et ajouter le lien public
+- [ ] Créer/publier le dépôt GitHub et ajouter le lien
+- [ ] Ajouter le projet au portfolio et ajouter le lien
+- [ ] Ajouter une capture d’écran réelle dans le portfolio
+- [ ] Relire le rapport et remplacer tous les espaces réservés
+- [ ] S’inscrire et participer à la séance de rétroaction
